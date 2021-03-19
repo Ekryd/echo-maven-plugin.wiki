@@ -21,7 +21,7 @@ The plugin should emulate the ant command 'echo', but with the following excepti
 ## Example
 Maven users can add this plugin with the following addition to their pom.xml file. This will output a message at the start of the build. The text in the message tag can be what you want.
 
-{{{
+```
 <build>
   <plugins>
       <plugin>
@@ -42,15 +42,16 @@ Maven users can add this plugin with the following addition to their pom.xml fil
       </plugin>
   </plugins>
 </build>
-}}}
+```
 
 ## Version History
 [Versions]
 
 ## Download
-The plugin is hosted i [http://mvnrepository.com/artifact/com.google.code.echo-maven-plugin/echo-maven-plugin Maven Central] and will be downloaded automatically if you include it as a plugin in your pom file.
+The plugin is hosted i [Maven Central](http://mvnrepository.com/artifact/com.google.code.echo-maven-plugin/echo-maven-plugin) and will be downloaded automatically if you include it as a plugin in your pom file.
 
 ## Donations
 If you use it, then please consider some encouragement.
 
-[https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=JB25X84DDG5JW&lc=SE&item_name=Encourage%20the%20development&item_number=Echo%2dmaven%2dplugin&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif]
+![https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=JB25X84DDG5JW&lc=SE&item_name=Encourage%20the%20development&item_number=Echo%2dmaven%2dplugin&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)
+
