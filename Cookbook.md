@@ -24,9 +24,9 @@ Observe that you need configure a message to output too.
   <build>
     <plugins>
       <plugin>
-        <groupId>com.google.code.echo-maven-plugin</groupId>
+        <groupId>com.github.ekryd.echo-maven-plugin</groupId>
         <artifactId>echo-maven-plugin</artifactId>
-        <version>1.0.0</version>
+        <version>1.2.0</version>
         <inherited>false</inherited>
         <configuration>
           <!-- You will place configuration stuff here -->
@@ -52,7 +52,7 @@ Observe that you need configure a message to output too.
 
 ## find a live example of using the plugin? ##
 
-Have a look at my [SortPom](https://code.google.com/p/sortpom/) plugin that uses the echo maven plugin. See [Pom-file](https://code.google.com/p/sortpom/source/browse/pom.xml)
+Have a look at my [SortPom](https://github.com/Ekryd/sortpom) plugin that uses the echo maven plugin. See [Pom-file](https://github.com/Ekryd/sortpom/blob/master/pom.xml)
 
 ## output a message during a build? ##
 
@@ -201,9 +201,9 @@ This could be an entry in a multi-module Maven setup. The entry would be in each
 Please notice that phase has been set to 'verify' (which is after phase 'test').
 ```
       <plugin>
-        <groupId>com.google.code.echo-maven-plugin</groupId>
+        <groupId>com.github.ekryd.echo-maven-plugin</groupId>
         <artifactId>echo-maven-plugin</artifactId>
-        <version>1.0.0</version>
+        <version>1.2.0</version>
         <inherited>false</inherited>
         <configuration>
           <message>Submodule ${project.artifactId}. All tests are ok, timestamp: ${maven.build.timestamp} ${line.separator}</message>
@@ -227,8 +227,8 @@ Please notice that phase has been set to 'verify' (which is after phase 'test').
 
 The plugin is not dependent on a pom-file:
 ```
-mvn com.google.code.echo-maven-plugin:echo-maven-plugin:1.0.0:echo -Decho.message="No strings attached"
+mvn com.github.ekryd.echo-maven-plugin:echo-maven-plugin:1.2.0:echo -Decho.message="No strings attached"
 ```
 
 # Questions #
-Add an [issue](https://code.google.com/p/echo-maven-plugin/issues/list)
+Add an [issue](https://github.com/Ekryd/echo-maven-plugin/issues)
