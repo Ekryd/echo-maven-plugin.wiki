@@ -25,12 +25,12 @@ Maven users can add this plugin with the following addition to their pom.xml fil
 <build>
   <plugins>
       <plugin>
-        <groupId>com.google.code.echo-maven-plugin</groupId>
+        <groupId>com.github.ekryd.echo-maven-plugin</groupId>
         <artifactId>echo-maven-plugin</artifactId>
-        <version>1.0.0</version>
+        <version>1.2.0</version>
         <inherited>false</inherited>
         <configuration>
-        <message>${line.separator} Notice: please use -Ddev to compile without signing the jar${line.separator}</message>
+          <message>${line.separator} Notice: please use -Ddev to compile without signing the jar${line.separator}</message>
         </configuration>
         <executions>
           <execution>
