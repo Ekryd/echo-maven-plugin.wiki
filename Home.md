@@ -1,13 +1,13 @@
-=Echo-Maven-Plugin=
+# Echo-Maven-Plugin
 Maven plugin that outputs text during a maven build. The plugin is an alternative to the using antrun plugin and the echo ant command.
 
-==News==
+## News
   * 2014-04-21: Released 1.0.0. Fixed bugs, issue 1 and issue 2
   * 2014-04-19: Documentation should be complete
   * 2014-04-18: More documentation
   * 2014-03-18: Released 0.0.1. Starting to write documentation.
 
-==Goals Overview==
+## Goals Overview
 The Echo Plugin has one goal: *echo* which outputs the message.
 
 The plugin should emulate the ant command 'echo', but with the following exceptions:
@@ -15,10 +15,10 @@ The plugin should emulate the ant command 'echo', but with the following excepti
   * The attribute 'output' does not exist
   * The default value for the attribute 'level' is INFO, not WARN.
 
-==How to use the plugin==
+## How to use the plugin
 [Cookbook](Cookbook)
 
-==Example==
+## Example
 Maven users can add this plugin with the following addition to their pom.xml file. This will output a message at the start of the build. The text in the message tag can be what you want.
 
 {{{
@@ -44,13 +44,13 @@ Maven users can add this plugin with the following addition to their pom.xml fil
 </build>
 }}}
 
-==Version History==
+## Version History
 [Versions]
 
-==Download==
+## Download
 The plugin is hosted i [http://mvnrepository.com/artifact/com.google.code.echo-maven-plugin/echo-maven-plugin Maven Central] and will be downloaded automatically if you include it as a plugin in your pom file.
 
-==Donations==
+## Donations
 If you use it, then please consider some encouragement.
 
 [https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=JB25X84DDG5JW&lc=SE&item_name=Encourage%20the%20development&item_number=Echo%2dmaven%2dplugin&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif]
