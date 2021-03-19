@@ -16,7 +16,7 @@ The plugin should emulate the ant command 'echo', but with the following excepti
   * The default value for the attribute 'level' is INFO, not WARN.
 
 ==How to use the plugin==
-[Cookbook]
+[Cookbook](Cookbook.md)
 
 ==Example==
 Maven users can add this plugin with the following addition to their pom.xml file. This will output a message at the start of the build. The text in the message tag can be what you want.
